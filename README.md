@@ -40,6 +40,7 @@ What is PKM (Personal Knowledge Management): https://en.wikipedia.org/wiki/Perso
 	- AI-powered / local-first PKM
 		- [Remio - Local-first AI memory and knowledge base](https://remio.ai/)
                 - [Quick Capture: Supasend - Capture notes and tasks in all your second brain apps from just one app](https://supasend.app)
+		- [ThreadAttic - Local-first folders, search, prompt library & Obsidian Markdown export for ChatGPT and Claude (plus a free MIT offline export converter)](https://lukaslabs.top/threadattic)
 	- Visual Note-taking Tools
 		- [Heptabase](https://heptabase.com/)
 		- [Muse App](https://museapp.com/)
