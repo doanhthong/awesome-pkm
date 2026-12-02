@@ -50,6 +50,7 @@ What is PKM (Personal Knowledge Management): https://en.wikipedia.org/wiki/Perso
 	- [Readwise](https://readwise.io/)
 	- [Raindrop.io](https://raindrop.io/)
 	- [Burn 451 - 24h bookmark timer with AI-summarized vaults](https://www.burn451.cloud/)
+	- [1234asdf - Read-later app that pulls out key points and shows the source line for each](https://1234asdf.com/?utm_source=awesome-pkm&utm_medium=referral&utm_campaign=directories)
 - Frameworks
 	- [LYT Kit - LYT Kit (linkingyourthinking.com)](https://notes.linkingyourthinking.com/Umami/LYT+Kit)
 	- [Building a Second Brain: The Illustrated Notes (maggieappleton.com)](https://maggieappleton.com/basb)
