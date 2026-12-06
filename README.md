@@ -50,6 +50,7 @@ What is PKM (Personal Knowledge Management): https://en.wikipedia.org/wiki/Perso
 	- [Readwise](https://readwise.io/)
 	- [Raindrop.io](https://raindrop.io/)
 	- [Burn 451 - 24h bookmark timer with AI-summarized vaults](https://www.burn451.cloud/)
+	- [PageToMD - Edge extension that clips web pages (incl. WeChat articles) to clean Markdown locally, no account or upload](https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd)
 - Frameworks
 	- [LYT Kit - LYT Kit (linkingyourthinking.com)](https://notes.linkingyourthinking.com/Umami/LYT+Kit)
 	- [Building a Second Brain: The Illustrated Notes (maggieappleton.com)](https://maggieappleton.com/basb)
