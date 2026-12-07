@@ -22,7 +22,7 @@ What is PKM (Personal Knowledge Management): https://en.wikipedia.org/wiki/Perso
 		- [Notion](https://notion.so)
 		- [RemNote | The All-in-One Tool for Thinking and Learning](https://www.remnote.com/)
 		- [Obsidian](https://obsidian.md/)
-  - - [Valutorio | Free native Markdown notes app for Mac and iPhone; keeps your plain-file notes folder](https://valutorio.com/)
+		- [Valutorio | Free native Markdown notes app for Mac and iPhone; keeps your plain-file notes folder](https://valutorio.com/)
 		- [Coda](https://coda.io)
 		- [Mem.ai](https://mem.ai/)
 		- Evernote
