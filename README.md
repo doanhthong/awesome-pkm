@@ -54,3 +54,4 @@ What is PKM (Personal Knowledge Management): https://en.wikipedia.org/wiki/Perso
 	- [LYT Kit - LYT Kit (linkingyourthinking.com)](https://notes.linkingyourthinking.com/Umami/LYT+Kit)
 	- [Building a Second Brain: The Illustrated Notes (maggieappleton.com)](https://maggieappleton.com/basb)
 	- [Evergreen notes by andymatuschak.org](https://notes.andymatuschak.org/Evergreen_notes)
+	- [Obsidian Business OS - MIT-licensed plain-Markdown Obsidian starter vault for company operations, rules, clients, finance, and AI-agent routines](https://github.com/incredible-one/obsidian-business-os)
