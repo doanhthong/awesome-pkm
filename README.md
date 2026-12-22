@@ -20,6 +20,7 @@ What is PKM (Personal Knowledge Management): https://en.wikipedia.org/wiki/Perso
 	- SaaS with free plan
 		- [Aktaba | A frictionless PKMS designed for knowledge analysis and synthesis](https://aktaba.com)
 		- [Notion](https://notion.so)
+		- [Quarry | A story bible with linked notes for characters, places and events](https://thestoryshack.com/writer/)
 		- [RemNote | The All-in-One Tool for Thinking and Learning](https://www.remnote.com/)
 		- [Obsidian](https://obsidian.md/) 
 		- [Coda](https://coda.io)
