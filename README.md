@@ -39,6 +39,8 @@ What is PKM (Personal Knowledge Management): https://en.wikipedia.org/wiki/Perso
 		- [Roam Research – A note taking tool for networked thought.](https://roamresearch.com/)
 	- AI-powered / local-first PKM
 		- [Remio - Local-first AI memory and knowledge base](https://remio.ai/)
+		- [Cue by Sophon - Desktop voice dictation, consent-first bot-free meeting notes, and on-device Gemma 4 workflows for macOS and Windows (free plan)](https://heycue.io/)
+		- [PDF AI: Podcast, Notes & Visual Digest - Document study, AI notes, and visual digests on iOS and Android](https://sophoninc.com/pdf-ai)
                 - [Quick Capture: Supasend - Capture notes and tasks in all your second brain apps from just one app](https://supasend.app)
 	- Visual Note-taking Tools
 		- [Heptabase](https://heptabase.com/)
