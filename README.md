@@ -38,6 +38,7 @@ What is PKM (Personal Knowledge Management): https://en.wikipedia.org/wiki/Perso
 	- SaaS no free plan
 		- [Roam Research – A note taking tool for networked thought.](https://roamresearch.com/)
 	- AI-powered / local-first PKM
+		- [Devot - Local-first Markdown notes for Mac and iPhone with per-notebook MCP access on Mac](https://github.com/devot-notes/devot)
 		- [Remio - Local-first AI memory and knowledge base](https://remio.ai/)
                 - [Quick Capture: Supasend - Capture notes and tasks in all your second brain apps from just one app](https://supasend.app)
 	- Visual Note-taking Tools
